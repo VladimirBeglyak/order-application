@@ -1,0 +1,43 @@
+server:
+  http_listen_port: 9080
+
+positions:
+  filename: /tmp/positions.yaml
+
+clients:
+  - url: http://loki:3100/loki/api/v1/push
+
+scrape_configs:
+
+  - job_name: api-gateway
+
+    static_configs:
+      - targets:
+          - localhost
+
+        labels:
+          job: spring-boot
+          service: api-gateway
+          __path__: /logs/api-gateway.log
+
+  - job_name: order-service
+
+    static_configs:
+      - targets:
+          - localhost
+
+        labels:
+          job: spring-boot
+          service: order-service
+          __path__: /logs/order-service.log
+
+  - job_name: product-service
+
+    static_configs:
+      - targets:
+          - localhost
+
+        labels:
+          job: spring-boot
+          service: product-service
+          __path__: /logs/product-service.log

@@ -1,0 +1,5 @@
+rootProject.name = 'order-application'
+include 'common'
+include 'order-service'
+include 'product-service'
+include 'api-gateway'

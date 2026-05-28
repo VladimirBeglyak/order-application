@@ -1,0 +1,97 @@
+# =========================
+# IntelliJ IDEA
+# =========================
+.idea/
+*.iml
+
+/shelf/
+/workspace.xml
+
+# Editor HTTP Client
+/httpRequests/
+
+# Database tools
+/dataSources/
+/dataSources.local.xml
+
+# =========================
+# Gradle
+# =========================
+.gradle/
+build/
+
+# Submodules build dirs
+**/build/
+
+# Gradle wrapper jar НЕ игнорировать
+!gradle/wrapper/gradle-wrapper.jar
+
+# =========================
+# Java
+# =========================
+*.class
+*.log
+*.ctxt
+
+# JVM crash logs
+hs_err_pid*
+replay_pid*
+
+# =========================
+# Logs
+# =========================
+logs/
+*.log
+
+# Loki / Promtail positions
+positions.yaml
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Environment
+# =========================
+.env
+.env.local
+
+# Secrets
+application-local.yml
+application-secret.yml
+
+# =========================
+# Docker
+# =========================
+docker-data/
+volumes/
+
+# =========================
+# Monitoring
+# =========================
+grafana-data/
+prometheus-data/
+loki-data/
+
+# =========================
+# VS Code
+# =========================
+.vscode/
+
+# =========================
+# Node (если frontend появится)
+# =========================
+node_modules/
+
+# =========================
+# Testcontainers
+# =========================
+.testcontainers.properties
+
+# =========================
+# Temporary files
+# =========================
+*.tmp
+*.temp
