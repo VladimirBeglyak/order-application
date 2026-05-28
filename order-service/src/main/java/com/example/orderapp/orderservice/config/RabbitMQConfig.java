@@ -74,4 +74,12 @@ public class RabbitMQConfig {
   public Binding cancelledBinding() {
     return BindingBuilder.bind(orderCancelledQueue()).to(orderExchange()).with(ORDER_CANCELLED_ROUTING_KEY);
   }
+
+  @Bean
+  public Queue orderQueue() {
+    return QueueBuilder
+        .durable("orders.queue")
+        .quorum()
+        .build();
+  }
 }

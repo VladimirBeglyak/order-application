@@ -60,4 +60,12 @@ public class RabbitMQConfig {
   public Binding orderCreatedBinding() {
     return BindingBuilder.bind(productOrderCreatedQueue()).to(orderExchange()).with(ORDER_CREATED_ROUTING_KEY);
   }
+
+  @Bean
+  public Queue orderQueue() {
+    return QueueBuilder
+        .durable("orders.queue")
+        .quorum()
+        .build();
+  }
 }

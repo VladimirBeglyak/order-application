@@ -25,3 +25,11 @@ scrape_configs:
         labels:
           application: product-service
           service: product-service
+
+  - job_name: 'rabbitmq'
+    static_configs:
+      - targets: [ 'host.docker.internal:15692' ]
+        labels:
+          application: rabbitmq
+          service: rabbitmq
+

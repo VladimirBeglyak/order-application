@@ -27,7 +27,7 @@ public class OrderController {
   }
 
   @GetMapping("/{id}")
-  public ResponseEntity<Order> getOrder(@PathVariable UUID id) {
+  public ResponseEntity<Order> getOrder(@PathVariable("id") UUID id) {
     return orderRepository.findById(id)
         .map(ResponseEntity::ok)
         .orElse(ResponseEntity.notFound().build());
